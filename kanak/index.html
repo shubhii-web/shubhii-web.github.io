@@ -266,6 +266,7 @@ legend,.lbl{display:block;font-weight:800;margin-bottom:8px;padding:0}
       <p class="hand">Happy birthday! A text felt too small for you, so I built you a tiny corner of the internet instead.</p>
       <p class="hand">You were my first real friend in college, and somehow you're still stuck with me. You are one of the best things that ever happened to me. The hugs, the laughs, the late-night talks, all of it.</p>
       <p class="hand">Inside: a cake for your wish, a quiz about you, reasons you're the best, and letters for later.</p>
+      <p class="hand">Thanks for hearing all my rants, and even if you tease me all the time, I still love you.</p>
       <p class="hand">Love you lots,<br>Shambhavi</p>
       <a class="btn" href="#day">Start here</a>
     </article>
@@ -579,7 +580,7 @@ qc.addEventListener('click',e=>{
 drawQ();
 
 /* reasons */
-const R=["You make every room louder, in the best way.","Your hugs fix everything. Everything.","The way you dance, like the music is coming from you.","You laugh at my bad jokes. Most of them.","You tell me the truth, even when I don't want to hear it.","You remember the small things.","You show up. Every single time.","You're the first person I text with good news.","You're scarily good at reading people.","You make ordinary days feel like a celebration.","You're talented, and you work hard on top of that.","You're kind to everyone you meet.","You never let anyone feel left out.","You were born on Christmas, so you're basically a gift.","Our late-night talks that go on way too long.","You hype me up like no one else.","You're beautiful, inside and out.","You are, quite simply, a great human.","You were my first real friend in college. College got a lot better after that.","Because you're Kanak. That's the whole reason."];
+const R=["You make every room louder, in the best way.","Your hugs fix everything. Everything.","The way you dance, like the music is coming from you.","You laugh at my bad jokes. Most of them.","You tell me the truth, even when I don't want to hear it.","You remember the small things.","You show up. Every single time.","You're the first person I text with good news.","You're scarily good at reading people.","You make ordinary days feel like a celebration.","You're talented, and you work hard on top of that.","You're kind to everyone you meet.","You never let anyone feel left out.","You were born on Christmas, so you're basically a gift.","Our late-night talks that go on way too long.","You hype me up like no one else.","You're beautiful, inside and out.","You are, quite simply, a great human.","You were my first real friend in college. College got a lot better after that.","You listen to all my rants and never get tired of them.","You tease me all the time, and I still love you.","Because you're Kanak. That's the whole reason."];
 let deck=[],seen=new Set();
 const shuffle=()=>{deck=R.map((_,i)=>i);for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}};
 const showReason=i=>{seen.add(i);$('#rn').textContent=`Reason ${i+1}`;$('#rt').textContent=R[i];$('#rseen').textContent=seen.size>=R.length?`You've read all ${R.length}. There are more, I just ran out of space.`:`You've read ${seen.size} of ${R.length}.`;const c=$('#rcard');c.classList.remove('in');void c.offsetWidth;c.classList.add('in')};
@@ -595,7 +596,7 @@ setTimeout(()=>{if(!gal.children.length)$('#pics').hidden=true},4000);
 /* open when letters */
 const L=[
  {t:"it's your birthday",b:["Happy birthday, Kanak!","I hope today is loud, sweet, and full of cake.","You deserve every good thing coming your way this year."]},
- {t:"you miss me",b:["Close your eyes and think of our last hug.","That warm feeling? That's me, missing you back at the same moment.","Now call me. I'll pick up."]},
+ {t:"you need to hear this",b:["Thank you for hearing all my rants. Every single one, even the repeat ones.","And even if you tease me all the time, I still love you.","(Okay, maybe because of it.)"]},
  {t:"you're nervous",b:["Breathe. You've got this.","You always do better than you think you will.","I'll be cheering louder than anyone. Embarrassingly loud."]},
  {t:"you're sad",b:["Hey Kanak. Whatever it is, it won't win.","Eat something nice, put on music, and then tell me everything.","I'm on your side. Always."]},
  {t:"you can't sleep",b:["Think of the best day we've had together.","Then plan an even better one.","Good night, legend. Tomorrow's yours."]},
