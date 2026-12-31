@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Shambhavi</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Hey Shubhi, I made you something. Open it.">
+<meta property="og:title" content="For Shubhi">
+<meta property="og:description" content="I made you something. Open it.">
+<meta name="theme-color" content="#b0123c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 90'%3E%3Cpath d='M50 88C20 66 2 50 2 28 2 13 14 2 28 2c10 0 18 6 22 14C54 8 62 2 72 2c14 0 26 11 26 26 0 22-18 38-48 60Z' fill='%23d81b4a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Serif+Display&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: tender and playful, a love note with little games inside
+   IDEA a handmade valentine scrapbook: sealed envelope, coupons, letters, a ticket, a heart that fills
+   PICTURE the envelope that opens into a letter; later a heart that fills as she slides
+   COLOUR raspberry band, blush and paper grounds, wine ink, one hot red accent
+   TYPE DM Serif Display titles, Caveat for handwriting, Nunito for text
+   LAYOUT laptop: title across the top, envelope large beneath, then alternating two-column bands; phone: title, picture, controls */
+:root{color-scheme:light dark;--bg:light-dark(#fff6f7,#1a0710);--blush:light-dark(#ffe1e8,#2a0c18);--paper:light-dark(#fffdfb,#341321);--ink:light-dark(#3a0a1b,#ffe6ec);--soft:light-dark(#7a3a4f,#e9aebe);--red:light-dark(#d81b4a,#ff5a85);--rose:light-dark(#b0123c,#5a0f27);--line:light-dark(#f2c2cf,#5b2236);--onred:light-dark(#fff,#2b0612)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,50px);margin-bottom:12px}
+h3{font-size:clamp(23px,2.6vw,28px)}
+p{margin:0 0 .8em}
+.hand{font-family:Caveat,cursive;font-size:27px;line-height:1.25}
+.band{padding-block:clamp(52px,7vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.alt{background:var(--blush)}
+.wrap{max-width:1140px;margin:0 auto}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:center}
+.lede{color:var(--soft);max-width:36ch}
+.small{font-size:14px;color:var(--soft);margin:10px 0 0}
+.btn{font:800 17px/1 Nunito,sans-serif;min-height:48px;padding:14px 26px;border-radius:999px;border:2px solid var(--red);background:var(--red);color:var(--onred);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:transform .25s,background .2s}
+.btn:hover{background:color-mix(in srgb,var(--red) 82%,#000)}
+.btn.ghost{background:transparent;color:var(--red)}
+.btn.ghost:hover{background:color-mix(in srgb,var(--red) 10%,transparent)}
+.link{font:700 15px Nunito,sans-serif;background:none;border:0;color:var(--soft);text-decoration:underline;cursor:pointer;min-height:44px;padding:0}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.hero :focus-visible,.end :focus-visible{outline-color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+.hero{position:relative;overflow:hidden;background:var(--rose);color:#fff;padding:0 max(5vw,16px) clamp(44px,6vw,80px)}
+.sky{position:absolute;inset:0;pointer-events:none}
+.sky span{position:absolute;display:block}
+.nav{position:relative;z-index:1;display:flex;align-items:center;gap:16px;max-width:1140px;margin:0 auto;padding-block:12px}
+.brand{font:400 26px "DM Serif Display",serif;color:#fff;text-decoration:none;flex:none;padding:8px 0}
+.brand span{font-family:Caveat,cursive;color:#ffc2d1}
+.links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.links a{flex:none;color:#ffe3ea;text-decoration:none;font-weight:700;font-size:15px;padding:12px 10px;border-radius:8px}
+.links a:hover{background:rgb(255 255 255/.14)}
+.herohead{position:relative;z-index:1;max-width:1140px;margin:clamp(12px,3vw,40px) auto 0;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 32px}
+.hero h1{font-size:clamp(54px,9.5vw,108px)}
+.herohead .hand{color:#ffd5df;max-width:21ch;margin:0 0 8px;font-size:clamp(24px,2.6vw,30px)}
+.stage{position:relative;z-index:1;max-width:1140px;margin:clamp(8px,2vw,24px) auto 0;display:grid;justify-items:center}
+.envwrap{position:relative;width:min(580px,100%);aspect-ratio:580/492}
+.tap{position:absolute;inset:0 0 auto;height:26%;display:grid;place-items:center;margin:0;color:#ffd5df;transition:opacity .3s}
+.env{position:absolute;left:0;right:0;bottom:0;aspect-ratio:8/5;border:0;padding:0;background:none;cursor:pointer;perspective:1400px;border-radius:12px}
+.env>span{position:absolute;display:block}
+.back{inset:0;border-radius:12px;background:#f0b8c7;box-shadow:0 26px 40px -14px rgb(50 0 15/.55)}
+.letter{left:6%;right:6%;top:6%;height:84%;border-radius:8px;background:#fffdfb;color:#3a0a1b;text-align:center;padding-top:7%;z-index:1;transition:transform .8s .45s cubic-bezier(.3,.7,.3,1)}
+.letter .hand{font-size:clamp(26px,5vw,38px)}
+.pocket{inset:0;z-index:2;border-radius:12px;background:linear-gradient(165deg,#ffe9ef,#f8cbd7);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%)}
+.pocket::after{content:"";position:absolute;inset:0;background:#f5c0ce;clip-path:polygon(0 100%,50% 50%,100% 100%)}
+.flap{left:0;right:0;top:0;height:60%;z-index:3;transform-origin:50% 0;background:linear-gradient(#f8cdd8,#f0b1c2);clip-path:polygon(0 0,100% 0,50% 100%);border-radius:12px 12px 0 0;transition:transform .7s cubic-bezier(.4,0,.2,1),opacity .7s,z-index 0s .35s}
+.seal{left:50%;top:60%;width:clamp(54px,13%,78px);aspect-ratio:1;translate:-50% -50%;z-index:4;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff5c86,#a80f38);display:grid;place-items:center;box-shadow:0 4px 0 #84092a,0 10px 18px rgb(0 0 0/.25);transition:opacity .3s,scale .3s}
+.seal svg{width:52%}
+.env:hover .seal{scale:1.08}
+.env.open .flap{transform:rotateX(180deg);opacity:0;z-index:0}
+.env.open .seal{opacity:0}
+.env.open .letter{transform:translateY(-38%)}
+.envwrap.open .tap{opacity:0}
+.note{width:min(680px,100%);background:#fffdfb;color:#3a0a1b;border-radius:14px;padding:clamp(24px,4vw,44px);box-shadow:0 26px 40px -14px rgb(50 0 15/.55);animation:rise .7s cubic-bezier(.2,.7,.3,1)}
+.note .hand{font-size:clamp(23px,2.5vw,28px);margin-bottom:.6em}
+.note .btn{margin-top:8px;background:#d81b4a;border-color:#d81b4a;color:#fff}
+@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.96)}}
+
+.ushead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-areas:"t pic" "c pic";gap:0 clamp(24px,5vw,72px);align-items:start}
+.ustxt{grid-area:t;align-self:end}
+.count{grid-area:c;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:4px 18px;margin-top:20px}
+.cbig{font:400 clamp(88px,13vw,150px)/.9 "DM Serif Display",serif;color:var(--red);margin:0;font-variant-numeric:tabular-nums}
+.cunit{font:400 clamp(26px,3vw,34px)/1.05 "DM Serif Display",serif;margin:0 0 6px}
+.cclock{font-size:15px;color:var(--soft);margin:0;font-variant-numeric:tabular-nums}
+.cnext{grid-column:1/-1;list-style:none;margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 28px;font-weight:700}
+.cnext li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:8px}
+.polaroid{grid-area:pic;margin:0;justify-self:center;width:min(420px,100%);background:#fff;padding:14px 14px 4px;border-radius:4px;rotate:2.5deg;box-shadow:0 24px 40px -18px rgb(90 0 25/.5)}
+.polaroid img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px;background:#f3d9e0}
+.polaroid figcaption{color:#3a0a1b;text-align:center;padding:10px 4px 8px;font-size:clamp(22px,2.4vw,27px)}
+.ushead.nophoto{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"t c"}
+.ushead.nophoto .polaroid{display:none}
+.route{list-style:none;margin:clamp(40px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;position:relative}
+.route::before{content:"";position:absolute;left:8%;right:8%;top:27px;height:4px;border-radius:2px;background:var(--red)}
+.route li{position:relative;display:grid;justify-items:center;align-content:start;text-align:center;gap:6px}
+.dot{width:58px;height:58px;border-radius:50%;background:var(--red);display:grid;place-items:center;border:4px solid var(--blush);position:relative;z-index:1}
+.dot svg{width:26px;height:26px;stroke:var(--onred);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.route b{font:400 21px/1.1 "DM Serif Display",serif;margin-top:6px}
+.route p{font-size:15px;color:var(--soft);margin:0;max-width:22ch}
+.arena{position:relative;overflow:hidden;min-height:360px;border-radius:24px;background:var(--blush);border:1px solid var(--line);display:grid;place-content:center;justify-items:center;text-align:center;padding:32px 20px}
+.bigq{font:400 clamp(38px,5vw,56px)/1.05 "DM Serif Display",serif;margin:0 0 36px;text-wrap:balance}
+.btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+#no{transition:left .25s,top .25s}
+#no.tiny{font-size:13px;min-height:44px;padding:8px 14px}
+.won .hand{color:var(--red);max-width:24ch;margin:-20px auto 20px}
+
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"pic h" "pic ctl";gap:0 clamp(24px,5vw,72px);align-items:center}
+.how .h{grid-area:h;align-self:end}
+.how .ctl{grid-area:ctl;align-self:start}
+.heartbox{grid-area:pic;display:grid;place-items:center}
+.heartbox svg{width:min(440px,100%);height:auto;overflow:visible}
+.pct{font:400 clamp(60px,9vw,100px)/1 "DM Serif Display",serif;color:var(--red);margin:8px 0 0;font-variant-numeric:tabular-nums}
+#lovemsg{min-height:1.3em;margin:4px 0 8px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;cursor:pointer;margin:0 0 16px}
+input[type=range]::-webkit-slider-runnable-track{height:12px;border-radius:99px;background:linear-gradient(90deg,var(--red) var(--p,100%),var(--line) 0)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;margin-top:-10px;border-radius:50%;background:#fff;border:5px solid var(--red);box-shadow:0 2px 8px rgb(0 0 0/.25)}
+input[type=range]::-moz-range-track{height:12px;border-radius:99px;background:var(--line)}
+input[type=range]::-moz-range-progress{height:12px;border-radius:99px;background:var(--red)}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:5px solid var(--red)}
+
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,36px);box-shadow:0 18px 36px -22px rgb(120 10 40/.45)}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--soft);font-weight:800;margin-bottom:14px}
+.dots{display:flex;gap:7px}
+.dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--red)}
+.dots i.now{background:var(--red);box-shadow:0 0 0 3px color-mix(in srgb,var(--red) 30%,transparent)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:22px 0 10px}
+.opt{font:700 16px/1.3 Nunito,sans-serif;min-height:58px;padding:12px 16px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;text-align:left;transition:border-color .2s}
+.opt:hover:not(:disabled){border-color:var(--red)}
+.opt.sel{background:var(--red);border-color:var(--red);color:var(--onred)}
+.opt:disabled:not(.sel){opacity:.45;cursor:default}
+.reply{color:var(--red);min-height:1.3em;margin:6px 0 12px}
+.score{font:400 clamp(64px,9vw,96px)/1 "DM Serif Display",serif;color:var(--red);margin:4px 0 8px}
+
+.rz{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-areas:"deck h" "deck ctl";gap:0 clamp(24px,5vw,72px);align-items:center}
+.rz .h{grid-area:h;align-self:end}
+.rz .ctl{grid-area:ctl;align-self:start}
+.deck{grid-area:deck;position:relative;display:grid;padding:18px}
+.deck::before,.deck::after{content:"";position:absolute;inset:18px;border-radius:24px;background:var(--paper);border:1px solid var(--line)}
+.deck::before{rotate:-5deg}
+.deck::after{rotate:3deg}
+.rcard{position:relative;z-index:1;min-height:320px;border-radius:24px;background:var(--paper);border:1px solid var(--line);box-shadow:0 18px 36px -22px rgb(120 10 40/.45);display:grid;align-content:center;justify-items:center;text-align:center;padding:36px 28px;gap:14px}
+.rcard p{font:700 clamp(30px,3.6vw,40px)/1.15 Caveat,cursive;margin:0;max-width:19ch}
+.rcard svg{width:34px}
+.rn{font-weight:800;color:var(--red);font-size:15px}
+.rcard.in{animation:deal .45s cubic-bezier(.2,.7,.3,1)}
+@keyframes deal{from{transform:translateX(-36px) rotate(-6deg);opacity:0}}
+
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:4px 40px;margin-bottom:32px}
+.head h2{margin:0}
+.head .lede{margin:0;max-width:46ch}
+.lgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.lt{display:grid;gap:2px;justify-items:start;text-align:left;padding:18px 18px 16px;border-radius:20px;background:var(--paper);border:1px solid var(--line);color:var(--ink);cursor:pointer;font:inherit;transition:transform .2s,border-color .2s}
+.lt:hover{transform:translateY(-4px);border-color:var(--red)}
+.lt svg{width:100%;height:auto;margin-bottom:12px}
+.lw{font-size:14px;color:var(--soft);font-weight:800}
+.lname{font:400 25px/1.1 "DM Serif Display",serif}
+.lst{font-size:14px;font-weight:800;color:var(--red);margin-top:6px}
+dialog{border:0;border-radius:20px;padding:clamp(24px,4vw,44px);width:min(580px,calc(100% - 32px));background:#fffdfb;color:#3a0a1b;box-shadow:0 30px 60px -20px rgb(40 0 12/.6)}
+dialog::backdrop{background:rgb(40 0 12/.6)}
+#dlt{font:400 30px/1.1 "DM Serif Display",serif;margin-bottom:16px}
+#dlb p{margin:0 0 .5em}
+.sign{color:#d81b4a;margin:14px 0 20px}
+
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cp{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 132px;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.cpm{position:relative;padding:20px 18px;border-right:2px dashed var(--line)}
+.cpm::before,.cpm::after{content:"";position:absolute;right:-12px;width:22px;height:22px;border-radius:50%;background:var(--blush)}
+.cpm::before{top:-12px}
+.cpm::after{bottom:-12px}
+.cpm p{margin:6px 0 0;color:var(--soft);font-size:15px}
+.cps{display:grid;align-content:center;justify-items:center;gap:6px;padding:12px;text-align:center;background:color-mix(in srgb,var(--red) 7%,var(--paper))}
+.cps .btn{font-size:15px;padding:12px 16px}
+.wa{font-size:14px;font-weight:800;color:var(--red);line-height:1.25;padding:6px 0}
+.stamp{position:absolute;left:34%;top:50%;translate:-50% -50%;rotate:-12deg;border:3px solid var(--red);color:var(--red);font:800 18px Nunito,sans-serif;padding:3px 12px;border-radius:8px;opacity:0;pointer-events:none;background:color-mix(in srgb,var(--paper) 70%,transparent)}
+.cp.used .stamp{opacity:.95;animation:stamp .35s cubic-bezier(.3,1.6,.5,1)}
+.cp.used h3,.cp.used .cpm p{opacity:.55}
+@keyframes stamp{from{scale:1.8;opacity:0}}
+
+.scard{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:var(--paper);border:1px solid var(--line);box-shadow:0 18px 36px -22px rgb(120 10 40/.45)}
+.prize{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;padding:20px}
+.pbig{font:400 clamp(36px,5vw,56px)/1.05 "DM Serif Display",serif;color:var(--red);margin:6px 0 8px}
+.prize p:last-child{margin:0;color:var(--soft)}
+#scv{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .7s}
+#scv.gone{opacity:0;pointer-events:none}
+
+.dz{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-areas:"h tk" "ctl tk";gap:0 clamp(24px,5vw,72px);align-items:start}
+.dz .h{grid-area:h}
+.dctl{grid-area:ctl}
+fieldset{border:0;padding:0;margin:0 0 18px}
+legend,.lbl{display:block;font-weight:800;margin-bottom:8px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:700 15px Nunito,sans-serif;min-height:44px;padding:10px 16px;border-radius:999px;border:2px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.chip:hover{border-color:var(--red)}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+#dnote{font:16px Nunito,sans-serif;width:100%;min-height:50px;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:var(--paper);color:var(--ink)}
+.ticket{grid-area:tk;position:sticky;top:20px;background:#c2133f;color:#fff;border-radius:22px;overflow:hidden;box-shadow:0 22px 40px -20px rgb(90 0 25/.6)}
+.tk1{padding:26px 26px 22px}
+.tk1 .hand{color:#ffc9d6;margin:0}
+.tk1 h3{font-size:clamp(38px,4.4vw,50px);margin:2px 0 18px}
+.tk1 dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:0}
+.tk1 dt{color:#ffc9d6;font-size:14px;font-weight:800;padding-top:3px}
+.tk1 dd{margin:0;font-weight:800;font-size:18px;overflow-wrap:anywhere}
+.tk2{position:relative;border-top:2px dashed rgb(255 255 255/.45);padding:20px 26px 24px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tk2::before,.tk2::after{content:"";position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--blush)}
+.tk2::before{left:-12px}
+.tk2::after{right:-12px}
+.btn.white{background:#fff;border-color:#fff;color:#c2133f}
+.btn.white:hover{background:#ffe3ea}
+.btn.line{background:transparent;border-color:rgb(255 255 255/.7);color:#fff}
+#copied{font-size:14px;font-weight:700;color:#ffd5df;margin:0;flex-basis:100%}
+
+.end{background:var(--rose);color:#fff;text-align:center}
+.fin{display:grid;justify-items:center}
+.fin .hand{color:#ffd5df;margin:0 0 8px}
+.fin .bigq{max-width:14ch}
+.fmsg{max-width:26ch;margin:28px 0 0!important;font-size:clamp(28px,3.4vw,38px)!important;color:#fff!important}
+.foot{background:var(--rose);color:#ffd5df;text-align:center;font-size:15px;padding:0 16px 32px}
+.bh{position:fixed;z-index:50;pointer-events:none}
+.bh svg{display:block;width:100%}
+
+@media(max-width:980px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){
+.route{grid-template-columns:minmax(0,1fr);gap:22px}
+.route::before{left:27px;right:auto;top:20px;bottom:20px;width:4px;height:auto}
+.route li{grid-template-columns:58px minmax(0,1fr);justify-items:start;text-align:left;column-gap:16px;row-gap:2px}
+.route .dot{grid-row:span 2}
+.route b{margin-top:6px}
+.route p{max-width:none}
+}
+@media(max-width:760px){
+.two{grid-template-columns:minmax(0,1fr)}
+.how,.rz{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "pic" "ctl"}
+.rz{grid-template-areas:"h" "deck" "ctl"}
+.dz{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "tk" "ctl"}
+.ticket{position:relative;top:0;margin-bottom:28px}
+.heartbox svg{width:min(320px,80%);margin:12px 0}
+.lgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rz .ctl,.how .ctl{margin-top:16px}
+.ushead,.ushead.nophoto{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "pic" "c"}
+.polaroid{width:min(380px,92%);margin:22px 0 8px}
+}
+@media(max-width:600px){
+.cgrid{grid-template-columns:minmax(0,1fr)}
+.opts{grid-template-columns:minmax(0,1fr)}
+.lname{font-size:21px}
+.lt{padding:14px}
+.herohead .hand{font-size:24px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="sky" id="sky" aria-hidden="true"></div>
+  <nav class="nav" aria-label="Sections">
+    <a class="brand" href="#top">S <span>&amp;</span> A</a>
+    <div class="links">
+      <a href="#us">Our story</a><a href="#ask">The question</a><a href="#how">How much</a><a href="#quiz">Quiz</a><a href="#reasons">Reasons</a><a href="#letters">Letters</a><a href="#coupons">Coupons</a><a href="#scratch">Scratch</a><a href="#date">Our date</a><a href="#forever">Forever</a>
+    </div>
+  </nav>
+  <div class="herohead">
+    <h1>Hey Shubhi,</h1>
+    <p class="hand">I made you something. Open it, then keep scrolling.</p>
+  </div>
+  <div class="stage" id="stage">
+    <div class="envwrap" id="envwrap">
+      <p class="tap hand">Tap the seal to open</p>
+      <button class="env" id="env" aria-label="Open the envelope">
+        <span class="back"></span>
+        <span class="letter"><span class="hand">For my Shubhi</span></span>
+        <span class="pocket"></span>
+        <span class="flap"></span>
+        <span class="seal" id="seal"></span>
+      </button>
+    </div>
+    <article class="note" id="note" hidden>
+      <p class="hand">Dear Shubhi,</p>
+      <p class="hand">It started with one Instagram chat. Somehow that turned into long walks, shared plates, and kisses I still can't stop thinking about.</p>
+      <p class="hand">I could have just texted you, but you deserve more than a text. So I built you a tiny corner of the internet instead.</p>
+      <p class="hand">Inside: our story, some questions (answer honestly, there is only one right answer), letters for later, coupons you can cash in anytime, and our next date for you to plan.</p>
+      <p class="hand">Yours, always,<br>Aruu</p>
+      <a class="btn" href="#us">Start here</a>
+    </article>
+  </div>
+</header>
+
+<main>
+<section class="band alt" id="us">
+  <div class="wrap">
+    <div class="ushead" id="ushead">
+      <div class="ustxt">
+        <h2>Our story so far</h2>
+        <p class="lede">It started with an Instagram chat. Look at us now.</p>
+      </div>
+      <figure class="polaroid" id="pol">
+        <img src="us.jpg" alt="Shubhi and Aruu at a cafe" id="usimg">
+        <figcaption class="hand">Cafe date. Empty glass, full heart.</figcaption>
+      </figure>
+      <div class="count">
+        <p class="cbig" id="cdays">50</p>
+        <div>
+          <p class="cunit">days of us</p>
+          <p class="cclock" id="cclock">since 18 October 2026</p>
+        </div>
+        <ul class="cnext"><li id="cmon"></li><li id="cann"></li></ul>
+      </div>
+    </div>
+    <ol class="route">
+      <li><span class="dot"><svg viewBox="0 0 24 24"><path d="M4 5h16v11h-9l-5 4v-4H4z"/></svg></span><b>It started on Instagram</b><p>One chat that turned into everything.</p></li>
+      <li><span class="dot"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><b>18 October 2026</b><p>The day you became my Shubhi.</p></li>
+      <li><span class="dot"><svg viewBox="0 0 24 24"><ellipse cx="8.5" cy="8" rx="2.6" ry="4"/><ellipse cx="15.5" cy="15.5" rx="2.6" ry="4"/></svg></span><b>Long walks</b><p>Talking about everything and nothing. I never want them to end.</p></li>
+      <li><span class="dot"><svg viewBox="0 0 24 24"><circle cx="13.5" cy="12" r="7"/><circle cx="13.5" cy="12" r="3.3"/><path d="M3.5 4v16"/></svg></span><b>Eating together</b><p>One plate, two spoons, and you always get the best bite.</p></li>
+      <li><span class="dot"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 2.2C19.5 15.4 12 20 12 20z"/></svg></span><b>The kisses</b><p>No comment. Okay, one: I think about them way too much.</p></li>
+      <li><span class="dot"><svg viewBox="0 0 24 24"><path d="M12 12c-2-3-7.5-3-7.5 0s5.5 3 7.5 0 7.5-3 7.5 0-5.5 3-7.5 0"/></svg></span><b>Everything next</b><p>More walks, more food, more of us.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="ask">
+  <div class="wrap two">
+    <div>
+      <h2>First, a very important question</h2>
+      <p class="lede">Take your time. Actually, don't. There is only one right answer.</p>
+    </div>
+    <div class="arena" id="arena">
+      <div id="askq">
+        <p class="bigq" id="qtext">Do you love me?</p>
+        <div class="btns"><button class="btn" id="yes">Yes</button><button class="btn ghost" id="no">No</button></div>
+      </div>
+      <div class="won" id="won" hidden>
+        <p class="bigq">I knew it.</p>
+        <p class="hand">I love you more. That part is not up for debate.</p>
+        <a class="btn" href="#how">Next question</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="how">
+  <div class="wrap how">
+    <div class="h">
+      <h2>Okay, but how much?</h2>
+      <p class="lede">Slide to fill the heart. Be honest.</p>
+    </div>
+    <div class="heartbox" id="heartbox">
+      <svg viewBox="-4 -4 108 98" aria-hidden="true">
+        <defs><clipPath id="hc"><path id="hp1"/></clipPath></defs>
+        <path id="hp2" fill="var(--paper)"/>
+        <g clip-path="url(#hc)">
+          <rect id="fill" x="-4" y="0" width="108" height="90" fill="var(--red)"/>
+          <ellipse cx="27" cy="22" rx="13" ry="7" fill="#fff" opacity=".3" transform="rotate(-35 27 22)"/>
+        </g>
+        <path id="hp3" fill="none" stroke="var(--red)" stroke-width="2.5"/>
+      </svg>
+    </div>
+    <div class="ctl">
+      <p class="pct" id="pct">100%</p>
+      <p class="hand" id="lovemsg" aria-live="polite">Full heart. Correct answer.</p>
+      <label class="sr" for="love">How much do you love me</label>
+      <input type="range" id="love" min="0" max="100" value="100">
+      <button class="btn ghost" id="more">More than 100</button>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="quiz">
+  <div class="wrap two">
+    <div>
+      <h2>How well do you know us?</h2>
+      <p class="lede">Seven questions about us. No pressure. I am grading very generously.</p>
+    </div>
+    <div class="card" id="qcard" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="band alt" id="reasons">
+  <div class="wrap rz">
+    <div class="h">
+      <h2>Reasons I love you</h2>
+      <p class="lede">I tried to count them. I gave up somewhere around forever. Here are a few.</p>
+    </div>
+    <div class="deck">
+      <div class="rcard" id="rcard">
+        <span class="rn" id="rn">Reason 1</span>
+        <p id="rt"></p>
+        <span class="rh"></span>
+      </div>
+    </div>
+    <div class="ctl">
+      <button class="btn" id="rnext">Another reason</button>
+      <p class="small" id="rseen"></p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="letters">
+  <div class="wrap">
+    <div class="head">
+      <h2>Open when...</h2>
+      <p class="lede">Letters for later. Only open the one you need. (Okay, you can read them all right now. I know you will.)</p>
+    </div>
+    <div class="lgrid" id="lgrid"></div>
+  </div>
+</section>
+<dialog id="dlg" aria-labelledby="dlt">
+  <p id="dlt"></p>
+  <div class="hand" id="dlb"></div>
+  <p class="hand sign">Love, Aruu</p>
+  <button class="btn" id="dlx">Close</button>
+</dialog>
+
+<section class="band alt" id="coupons">
+  <div class="wrap">
+    <div class="head">
+      <h2>Love coupons</h2>
+      <p class="lede">Valid forever. Redeem one, then tell me, so I can't pretend I never saw it.</p>
+    </div>
+    <div class="cgrid" id="cgrid"></div>
+    <button class="link" id="creset">Reset all coupons</button>
+  </div>
+</section>
+
+<section class="band" id="scratch">
+  <div class="wrap two">
+    <div>
+      <h2>Scratch to win</h2>
+      <p class="lede">Every card is a winner. Use your finger or the mouse.</p>
+      <button class="btn ghost" id="snew">New card</button>
+    </div>
+    <div class="scard">
+      <div class="prize"><span class="rn">You won</span><p class="pbig" id="ptext">One long kiss</p><p>No returns, no refunds, no exchanges.</p></div>
+      <canvas id="scv" aria-label="Silver scratch area"></canvas>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="date">
+  <div class="wrap dz">
+    <div class="h">
+      <h2>Plan our next date</h2>
+      <p class="lede">You pick, I show up. That's the deal.</p>
+    </div>
+    <div class="dctl" id="dctl">
+      <fieldset><legend>Food</legend><div class="chips" data-g="food"></div></fieldset>
+      <fieldset><legend>Plan</legend><div class="chips" data-g="plan"></div></fieldset>
+      <fieldset><legend>When</legend><div class="chips" data-g="when"></div></fieldset>
+      <fieldset><legend>Dessert</legend><div class="chips" data-g="dessert"></div></fieldset>
+      <label class="lbl" for="dnote">Anything else?</label>
+      <input id="dnote" maxlength="60" placeholder="You're paying, obviously" autocomplete="off">
+    </div>
+    <div class="ticket" id="ticket">
+      <div class="tk1">
+        <p class="hand">Admit two</p>
+        <h3>Shubhi &amp; Aruu</h3>
+        <dl>
+          <dt>Food</dt><dd id="tfood"></dd>
+          <dt>Plan</dt><dd id="tplan"></dd>
+          <dt>When</dt><dd id="twhen"></dd>
+          <dt>Dessert</dt><dd id="tdes"></dd>
+          <dt id="tnl" hidden>Note</dt><dd id="tnote" hidden></dd>
+        </dl>
+      </div>
+      <div class="tk2">
+        <a class="btn white" id="tsend" href="#" target="_blank" rel="noopener">Send it to me</a>
+        <button class="btn line" id="tcopy">Copy</button>
+        <p id="copied" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band end" id="forever">
+  <div class="wrap fin">
+    <p class="hand">One last question</p>
+    <h2 class="bigq">Will you be mine forever?</h2>
+    <div class="btns" id="fbtns"><button class="btn white" data-f>Yes</button><button class="btn white" data-f>Obviously, yes</button></div>
+    <p class="hand fmsg" id="fmsg" hidden>Best answer. I love you, Shubhi. Today, tomorrow, and every 18th after that.</p>
+  </div>
+</section>
+</main>
+<footer class="foot">Made with a lot of love by your Aruu. December 2026.</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const HP='M50 88C20 66 2 50 2 28 2 13 14 2 28 2c10 0 18 6 22 14C54 8 62 2 72 2c14 0 26 11 26 26 0 22-18 38-48 60Z';
+const heart=c=>`<svg viewBox="0 0 100 90" aria-hidden="true"><path d="${HP}" fill="${c}"/></svg>`;
+const cols=['#ff4d7d','#d81b4a','#ff9db5','#ffffff','#ffc2d1','#b0123c'];
+const store={get(k,d){try{const v=localStorage.getItem('sh_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('sh_'+k,JSON.stringify(v))}catch(e){}}};
+const mid=el=>{const r=el.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2]};
+
+const burst=(x,y,n=22)=>{
+  if(still)n=5;
+  for(let i=0;i<n;i++){
+    const h=document.createElement('span'),s=12+Math.random()*24;
+    h.className='bh';h.style.cssText=`left:${x}px;top:${y}px;width:${s}px`;
+    h.innerHTML=heart(cols[i%cols.length]);document.body.append(h);
+    const a=Math.random()*Math.PI*2,d=60+Math.random()*160;
+    const k=h.animate([{transform:'translate(-50%,-50%) scale(.3)',opacity:1},{transform:`translate(calc(-50% + ${Math.cos(a)*d}px),calc(-50% + ${Math.sin(a)*d-80}px)) scale(1) rotate(${Math.random()*60-30}deg)`,opacity:0}],{duration:still?300:900+Math.random()*700,easing:'cubic-bezier(.2,.7,.3,1)'});
+    k.onfinish=()=>h.remove();
+  }
+};
+const rain=()=>{
+  if(still)return;
+  for(let i=0;i<50;i++){
+    const h=document.createElement('span'),s=14+Math.random()*26;
+    h.className='bh';h.style.cssText=`left:${Math.random()*100}vw;top:-40px;width:${s}px`;
+    h.innerHTML=heart(cols[i%cols.length]);document.body.append(h);
+    const k=h.animate([{transform:'translateY(0) rotate(0)'},{transform:`translateY(${innerHeight+80}px) rotate(${Math.random()*120-60}deg)`}],{duration:2200+Math.random()*1800,delay:i*45,easing:'cubic-bezier(.4,.1,.6,1)',fill:'backwards'});
+    k.onfinish=()=>h.remove();
+  }
+};
+
+/* hearts in the hero sky, kept to the sides */
+let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+$('#sky').innerHTML=Array.from({length:20},(_,i)=>{const l=i%2?84+rnd()*13:1+rnd()*12,t=34+rnd()*60,s=14+rnd()*30;return `<span style="left:${l}%;top:${t}%;width:${s}px;rotate:${(rnd()*50-25).toFixed(0)}deg;opacity:${(.14+rnd()*.3).toFixed(2)}">${heart('#fff')}</span>`}).join('');
+$('#seal').innerHTML=heart('#ffd5df');
+['#hp1','#hp2','#hp3'].forEach(id=>$(id).setAttribute('d',HP));
+document.querySelectorAll('.rh').forEach(e=>e.innerHTML=heart('var(--red)'));
+
+/* envelope */
+const env=$('#env');
+env.addEventListener('click',()=>{
+  if(env.classList.contains('open'))return;
+  env.classList.add('open');$('#envwrap').classList.add('open');
+  burst(...mid($('#seal')),18);
+  setTimeout(()=>{$('#envwrap').hidden=true;$('#note').hidden=false},still?150:1500);
+});
+
+/* our story: photo and days counter */
+const img=$('#usimg'),noPhoto=()=>$('#ushead').classList.add('nophoto');
+if(img.complete&&!img.naturalWidth)noPhoto();else img.addEventListener('error',noPhoto);
+const START=new Date(2026,9,18);
+const ord=n=>{const s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])};
+const nf=n=>n.toLocaleString('en-IN');
+const plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
+const tick=()=>{
+  const now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate()),ms=Math.max(0,now-START);
+  $('#cdays').textContent=nf(Math.round((today-START)/864e5));
+  $('#cclock').textContent=`That's ${nf(Math.floor(ms/36e5))} hours, ${Math.floor(ms/6e4)%60} minutes and ${Math.floor(ms/1e3)%60} seconds, since 18 October 2026`;
+  let n=new Date(now.getFullYear(),now.getMonth(),18);if(n<today)n=new Date(now.getFullYear(),now.getMonth()+1,18);
+  let a=new Date(now.getFullYear(),9,18);if(a<today)a=new Date(now.getFullYear()+1,9,18);
+  const dn=Math.round((n-today)/864e5),da=Math.round((a-today)/864e5),mo=(n.getFullYear()-2026)*12+n.getMonth()-9,yr=a.getFullYear()-2026;
+  $('#cmon').textContent=n.getMonth()===9?'':dn===0?`Happy ${ord(mo)} monthsary! It's the 18th.`:`${plural(dn,'day')} until our ${ord(mo)} monthsary`;
+  $('#cmon').hidden=n.getMonth()===9;
+  $('#cann').textContent=da===0?`Happy ${yr===1?'first':ord(yr)} anniversary!`:`${plural(da,'day')} until our ${yr===1?'first':ord(yr)} anniversary`;
+};
+tick();setInterval(tick,1000);
+
+/* do you love me */
+const yes=$('#yes'),no=$('#no'),arena=$('#arena');
+const lines=['No','Are you sure?','Pakka?','Shubhi, please','Think again','Soch lo ek baar','Aruu will cry','Error: "No" not found','Last chance...','ok fine, yes'];
+let tries=0,gaveUp=false,lastDodge=0;
+const hit=(a,b,m)=>!(a.right+m<b.left||a.left-m>b.right||a.bottom+m<b.top||a.top-m>b.bottom);
+const dodge=()=>{
+  lastDodge=Date.now();tries++;
+  no.textContent=lines[Math.min(tries,lines.length-1)];
+  if(tries>=lines.length-1){gaveUp=true;no.classList.add('tiny')}
+  yes.style.transform=`scale(${1+Math.min(tries,6)*.12})`;
+  const A=arena.getBoundingClientRect();
+  no.style.position='absolute';
+  const w=no.offsetWidth,h=no.offsetHeight,Y=yes.getBoundingClientRect(),Q=$('#qtext').getBoundingClientRect();
+  let x=12,y=12;
+  for(let k=0;k<60;k++){
+    x=12+Math.random()*Math.max(0,A.width-w-24);y=12+Math.random()*Math.max(0,A.height-h-24);
+    const r={left:A.left+x,top:A.top+y,right:A.left+x+w,bottom:A.top+y+h};
+    if(!hit(r,Y,14)&&!hit(r,Q,6))break;
+  }
+  no.style.left=x+'px';no.style.top=y+'px';
+};
+const sayYes=()=>{
+  burst(...mid(yes),30);
+  $('#askq').hidden=true;$('#won').hidden=false;
+};
+yes.addEventListener('click',sayYes);
+no.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&!gaveUp)dodge()});
+no.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'&&!gaveUp){e.preventDefault();dodge()}});
+no.addEventListener('click',()=>{if(gaveUp){if(Date.now()-lastDodge>400)sayYes()}else if(Date.now()-lastDodge>400){dodge();yes.focus()}});
+
+/* how much */
+const rng=$('#love'),pct=$('#pct'),lmsg=$('#lovemsg'),fill=$('#fill');
+const say=v=>v>=100?'Full heart. Correct answer.':v>=90?'Almost there. Keep going.':v>=75?'Hmm. Are you sure about that?':'Excuse me?';
+const setLove=(v,m)=>{rng.value=v;rng.style.setProperty('--p',v+'%');pct.textContent=v+'%';const hgt=90*v/100;fill.setAttribute('y',90-hgt);fill.setAttribute('height',hgt);lmsg.textContent=m||say(v)};
+let snapping=false;
+rng.addEventListener('input',()=>{if(!snapping)setLove(+rng.value)});
+rng.addEventListener('change',()=>{
+  const v0=+rng.value;if(v0>=75)return;
+  snapping=true;lmsg.textContent="That's not allowed. Fixing it.";
+  const t0=performance.now(),dur=still?1:900;
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),v=Math.round(v0+(100-v0)*(1-(1-p)**3));setLove(v,"That's not allowed. Fixing it.");if(p<1)requestAnimationFrame(step);else{snapping=false;setLove(100,'There. Much better. The slider only goes one way.')}};
+  setTimeout(()=>requestAnimationFrame(step),500);
+});
+$('#more').addEventListener('click',e=>{setLove(100,"Okay, that's the real answer. Mine too.");pct.textContent='∞';burst(...mid($('#heartbox')),34)});
+setLove(100);
+
+/* quiz */
+const Q=[
+ {q:"Where did our story start?",o:["Instagram","At a party","Through friends","In my dreams"],r:["Correct. Best chat I ever had.","Nope. It was Instagram.","Nope. It was Instagram. Thank you, Instagram.","Honestly, also true. But it was Instagram."]},
+ {q:"When did you officially become my Shubhi?",o:["18 October","18 September","8 October","The first time I saw you"],r:["Correct. Best date on the calendar.","Close, but it's 18 October.","So close. It's 18 October.","Cute, and maybe true. Officially, 18 October."]},
+ {q:"What's our favourite thing to do together?",o:["Long walks","Eating together","Making out","All of the above"],r:["Yes. Hand in hand, no destination.","Yes. Especially when you steal my food.","Very, very yes.","Correct. The order changes, the list doesn't."]},
+ {q:"Who always gets the best bite?",o:["Shubhi","Aruu","We split it fairly","What plate? It's our plate"],r:["Correct. Every single time.","Ha. That has never happened once.","We both know that's not true. It's you.","Correct, and somehow the best bite still ends up with you."]},
+ {q:"How many kisses are enough?",o:["One","Ten","A hundred","There's no such thing as enough"],r:["One? Be serious.","That's just the warm up.","Getting closer.","Correct answer. Come here."]},
+ {q:"Who is the boss in this relationship?",o:["Shubhi","Shubhi","Shubhi","Aruu"],r:["Correct.","Also correct.","Still correct.","Very funny. It's you."]},
+ {q:"Where do you see us in ten years?",o:["Still going on long walks","Still sharing plates","Still kissing like this","All of the above"],r:["Hand in hand.","And you still get the best bite.","Even more, if that's possible.","The best answer."]}
+];
+let qi=0,score=0,picked=false;
+const qc=$('#qcard');
+const drawQ=()=>{
+  if(qi>=Q.length){
+    qc.innerHTML=`<div class="qtop"><span>All done</span></div><p class="score">${score} / ${Q.length}</p><p class="hand reply">Funny how every answer was right. That's how it works when it's you.</p><p>Your prize: one long makeout session. It's waiting in the coupons.</p><button class="btn ghost" id="qagain">Play again</button>`;
+    burst(...mid(qc),26);return;
+  }
+  const x=Q[qi];picked=false;
+  qc.innerHTML=`<div class="qtop"><span>Question ${qi+1} of ${Q.length}</span><span class="dots">${Q.map((_,i)=>`<i class="${i<qi?'on':i===qi?'now':''}"></i>`).join('')}</span></div><h3>${x.q}</h3><div class="opts">${x.o.map((o,i)=>`<button class="opt" data-i="${i}">${o}</button>`).join('')}</div><p class="hand reply" id="reply"></p><button class="btn" id="qnext" hidden>${qi===Q.length-1?'See my score':'Next question'}</button>`;
+};
+qc.addEventListener('click',e=>{
+  const b=e.target.closest('.opt');
+  if(b&&!picked){
+    picked=true;score++;b.classList.add('sel');
+    qc.querySelectorAll('.opt').forEach(o=>o.disabled=true);
+    $('#reply').textContent=Q[qi].r[+b.dataset.i];
+    $('#qnext').hidden=false;burst(...mid(b),10);return;
+  }
+  if(e.target.id==='qnext'){qi++;drawQ();qc.querySelector('.opt,.btn')?.focus()}
+  if(e.target.id==='qagain'){qi=0;score=0;drawQ()}
+});
+drawQ();
+
+/* reasons */
+const R=["The way you say \"Aruu\".","One Instagram chat, and somehow I got you.","Long walks where I forget where we're going because I'm busy looking at you.","How your hand fits in mine on our walks.","Your happy face when the food arrives.","You steal the best bite off my plate, and I let you every single time.","Sharing one plate with you beats any fancy dinner.","You make every meal feel like a date.","Our kisses. Enough said.","The way you kiss me like nobody else is around.","How you pull me back in when I'm about to leave.","The way you laugh, especially when you're trying not to.","You're my favourite notification.","You listen to me ramble and still ask questions after.","Your sleepy voice on late night calls.","You're cute when you're angry. (Please don't be angry about this one.)","You believe in me more than I do.","You're the first person I want to tell everything to.","You make ordinary days feel like weekends.","Your hugs fix my whole day.","You're beautiful, and you don't even try.","You're my safe place.","Every day since 18 October has been better than the one before.","Because you're my Shubhi. That's the whole reason."];
+let deck=[],seen=new Set();
+const shuffle=()=>{deck=R.map((_,i)=>i);for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}};
+const showReason=i=>{
+  seen.add(i);$('#rn').textContent=`Reason ${i+1}`;$('#rt').textContent=R[i];
+  $('#rseen').textContent=seen.size>=R.length?`You've read all ${R.length}. There are more, I just ran out of space.`:`You've read ${seen.size} of ${R.length}.`;
+  const c=$('#rcard');c.classList.remove('in');void c.offsetWidth;c.classList.add('in');
+};
+$('#rnext').addEventListener('click',()=>{if(!deck.length)shuffle();let i=deck.pop();if(i===+$('#rn').textContent.slice(7)-1&&deck.length)i=deck.pop();showReason(i)});
+showReason(0);
+
+/* open when letters */
+const L=[
+ {t:"you miss me",b:["Close your eyes for five seconds.","Imagine we're on one of our long walks. Your hand in mine, me talking too much.","That warm feeling? That's me, missing you back at the exact same moment. Now call me. I'll pick up, even at 3 am."]},
+ {t:"you want a kiss",b:["Same. Honestly, always.","This letter is an IOU for one long kiss, valid the next time we meet.","Interest is included. I'm keeping count."]},
+ {t:"you're hungry",b:["Go eat. Right now. This is not a suggestion.","Send me a photo of it so I can be jealous.","And save me a bite. (You won't. That's okay. I love you anyway.)"]},
+ {t:"you're sad",b:["Hey Shubhi. Whatever it is, it won't win.","Eat something nice, drink some water, and then tell me everything.","I'm on your side. Always, no matter what."]},
+ {t:"you can't sleep",b:["Try counting the things I love about you instead of sheep.","You'll lose count before you get sleepy, but it's a nice way to lose.","Good night, my love. See you in the morning."]},
+ {t:"you're mad at me",b:["Okay. I probably deserve it, and I'm sorry.","You can be angry at me and still be loved by me, both at the same time.","The \"I say sorry first\" coupon is valid right now. Then let's go eat something and fix it."]},
+ {t:"you need a laugh",b:["Knock knock.","Who's there?","Aruu.","Aruu who?","Aruu going to kiss me, or keep reading letters?","You have to laugh now. It's in the rules."]},
+ {t:"you doubt yourself",b:["Read this twice.","You are smart. You are capable. You are going to be fine.","I've seen what you can do, and I'm not worried about you at all. You shouldn't be either."]}
+];
+let opened=store.get('letters',[]);
+const envSvg=o=>`<svg viewBox="0 0 160 100" aria-hidden="true"><rect x="1" y="1" width="158" height="98" rx="10" fill="#f0b8c7"/><path d="M1 99 80 48l79 51Z" fill="#f5c3d0"/>${o?'<path d="M4 4h152L80 30Z" fill="#fbd8e1"/>':'<path d="M1 8 80 62 159 8V11a10 10 0 0 0-10-10H11A10 10 0 0 0 1 11Z" fill="#fbd5df"/><g transform="translate(68 52) scale(.24)">'+`<path d="${HP}" fill="#d81b4a"/></g>`}</svg>`;
+const drawL=()=>{$('#lgrid').innerHTML=L.map((l,i)=>`<button class="lt" data-i="${i}">${envSvg(opened.includes(i))}<span class="lw">Open when</span><span class="lname">${l.t}</span><span class="lst">${opened.includes(i)?'Opened':'Sealed'}</span></button>`).join('')};
+drawL();
+const dlg=$('#dlg');
+$('#lgrid').addEventListener('click',e=>{
+  const b=e.target.closest('.lt');if(!b)return;const i=+b.dataset.i;
+  $('#dlt').textContent='Open when '+L[i].t;
+  $('#dlb').innerHTML=L[i].b.map(s=>`<p>${s}</p>`).join('');
+  if(!opened.includes(i)){opened.push(i);store.set('letters',opened);drawL()}
+  if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');
+});
+$('#dlx').addEventListener('click',()=>dlg.close?dlg.close():dlg.removeAttribute('open'));
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+/* coupons */
+const C=[
+ {t:"One long makeout session",s:"No phones. No rush. No interruptions."},
+ {t:"Dinner date, my treat",s:"You order. I pay. You still steal my food."},
+ {t:"One long walk",s:"Your route, your pace, my hand."},
+ {t:"The last bite is yours",s:"Of anything. Even my favourite."},
+ {t:"I say sorry first",s:"Even when I'm right. Especially then."},
+ {t:"One long hug",s:"No time limit. Valid anywhere."}
+];
+let used=store.get('coupons',[]);
+const wa=t=>'https://wa.me/?text='+encodeURIComponent(t);
+const drawC=()=>{$('#cgrid').innerHTML=C.map((c,i)=>{const u=used.includes(i);return `<div class="cp${u?' used':''}"><div class="cpm"><span class="rn">No. 0${i+1}</span><h3>${c.t}</h3><p>${c.s}</p></div><div class="cps">${u?`<a class="wa" href="${wa(`Hey Aruu, I'm redeeming my coupon: ${c.t}. No excuses.`)}" target="_blank" rel="noopener">Tell me on WhatsApp</a>`:`<button class="btn" data-c="${i}">Redeem</button>`}</div><span class="stamp">Redeemed</span></div>`}).join('')};
+drawC();
+$('#cgrid').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const p=mid(b);used.push(+b.dataset.c);store.set('coupons',used);drawC();burst(...p,16)});
+$('#creset').addEventListener('click',()=>{used=[];store.set('coupons',used);drawC()});
+
+/* scratch card */
+const P=["One long kiss","Dinner on me","A long walk, hand in hand","The best bite. Always.","Me. Forever."];
+let pi=0,done=false,down=false,last=null,moves=0;
+const cv=$('#scv'),cx=cv.getContext('2d');
+const paint=()=>{
+  if(done)return;
+  const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;if(!r.width)return;
+  cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);cx.setTransform(d,0,0,d,0,0);
+  cx.globalCompositeOperation='source-over';
+  const g=cx.createLinearGradient(0,0,r.width,r.height);g.addColorStop(0,'#c9bfc6');g.addColorStop(.5,'#f3eef1');g.addColorStop(1,'#b7acb4');
+  cx.fillStyle=g;cx.fillRect(0,0,r.width,r.height);
+  cx.fillStyle='rgba(176,18,60,.18)';
+  for(let y=18;y<r.height;y+=34)for(let x=(y/34%2)*20+14;x<r.width;x+=40){cx.save();cx.translate(x,y);cx.scale(.14,.14);cx.fill(new Path2D(HP));cx.restore()}
+  cx.fillStyle='#6f5d69';cx.font='800 22px Nunito, sans-serif';cx.textAlign='center';cx.textBaseline='middle';
+  cx.fillText('Scratch here',r.width/2,r.height/2);
+};
+const scro=new ResizeObserver(paint);scro.observe(cv);
+document.fonts?.ready.then(paint);
+const check=()=>{const a=cx.getImageData(0,0,cv.width,cv.height).data;let c=0,t=0;for(let i=3;i<a.length;i+=160){t++;if(a[i]===0)c++}if(c/t>.45){done=true;cv.classList.add('gone');burst(...mid(cv),30)}};
+const scr=e=>{const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;cx.globalCompositeOperation='destination-out';cx.lineWidth=40;cx.lineCap='round';cx.lineJoin='round';cx.beginPath();cx.moveTo(...(last||[x,y+.1]));cx.lineTo(x,y);cx.stroke();last=[x,y];if(++moves%10===0)check()};
+cv.addEventListener('pointerdown',e=>{if(done)return;down=true;last=null;cv.setPointerCapture(e.pointerId);scr(e)});
+cv.addEventListener('pointermove',e=>{if(down&&!done)scr(e)});
+const up=()=>{if(down&&!done)check();down=false;last=null};
+cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+$('#snew').addEventListener('click',()=>{pi=(pi+1)%P.length;done=false;moves=0;cv.style.transition='none';cv.classList.remove('gone');paint();$('#ptext').textContent=P[pi];void cv.offsetWidth;cv.style.transition=''});
+
+/* date planner */
+const D={food:["Momos","Pizza","Biryani","Street food","Cafe hopping","Cold coffee and fries"],plan:["Long walk","Movie","Long drive","Cafe and long talks","Sunset spot","Stay in and cuddle"],when:["Tonight","Tomorrow","This weekend","You decide"],dessert:["Ice cream","Kisses","Ice cream, then kisses"]};
+const pick=Object.assign({food:"Momos",plan:"Long walk",when:"This weekend",dessert:"Ice cream, then kisses"},store.get('date2',{}));
+const note=$('#dnote');note.value=pick.note||'';
+document.querySelectorAll('.chips').forEach(c=>{const g=c.dataset.g;c.innerHTML=D[g].map(v=>`<button class="chip" data-v="${v}" aria-pressed="${pick[g]===v}">${v}</button>`).join('')});
+const dtext=()=>`Date booked!\nFood: ${pick.food}\nPlan: ${pick.plan}\nWhen: ${pick.when}\nDessert: ${pick.dessert}${pick.note?`\nNote: ${pick.note}`:''}\nAdmit two: Shubhi and Aruu.`;
+const drawT=()=>{
+  $('#tfood').textContent=pick.food;$('#tplan').textContent=pick.plan;$('#twhen').textContent=pick.when;$('#tdes').textContent=pick.dessert;
+  $('#tnote').textContent=pick.note||'';$('#tnote').hidden=$('#tnl').hidden=!pick.note;
+  $('#tsend').href=wa(dtext());store.set('date',pick);
+};
+$('#dctl').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const g=b.parentElement.dataset.g;pick[g]=b.dataset.v;b.parentElement.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));drawT()});
+note.addEventListener('input',()=>{pick.note=note.value.trim();drawT()});
+$('#tcopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(dtext());$('#copied').textContent='Copied. Now paste it to me.'}catch(e){$('#copied').textContent="Couldn't copy. A screenshot works too."}});
+drawT();
+
+/* forever */
+$('#fbtns').addEventListener('click',e=>{if(!e.target.closest('[data-f]'))return;burst(...mid(e.target),36);rain();$('#fbtns').hidden=true;$('#fmsg').hidden=false});
+}
+</script>
+</body>
+</html>
