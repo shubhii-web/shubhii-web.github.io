@@ -9,7 +9,15 @@
 (async()=>{
 const m=document.getElementById('m');
 try{
-  let k=new URLSearchParams(location.hash.slice(1)).get('k');
+  const h=location.hash.slice(1);
+  let k=new URLSearchParams(h).get('k'),fromHash=!!k;
+  if(!k&&h){try{
+    const r=await fetch('w.bin',{cache:'no-cache'});const b=new Uint8Array(await r.arrayBuffer());
+    const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(decodeURIComponent(h).trim().toLowerCase()),'PBKDF2',false,['deriveKey']);
+    const wk=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:b.slice(0,16),iterations:600000},base,{name:'AES-GCM',length:256},false,['decrypt']);
+    const pk=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(16,28)},wk,b.slice(28)));
+    k=btoa(String.fromCharCode(...pk)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');fromHash=true;
+  }catch(e){}}
   try{if(k)localStorage.setItem('us-k',k);else k=localStorage.getItem('us-k')}catch(e){}
   if(!k)throw 0;
   const raw=Uint8Array.from(atob(k.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-k.length%4)%4)),c=>c.charCodeAt(0));
@@ -19,12 +27,12 @@ try{
   const ids=[...new Set(html.match(/i\/\d+\.bin/g)||[])];
   const urls=await Promise.all(ids.map(async id=>[id,URL.createObjectURL(new Blob([await dec(id)],{type:'image/jpeg'}))]));
   for(const[id,u]of urls)html=html.split('"'+id+'"').join('"'+u+'"');
-  if(location.hash.includes('k='))history.replaceState(null,'',location.pathname);
+  if(fromHash)history.replaceState(null,'',location.pathname);
   document.open();document.write(html);document.close();
 }catch(e){
   try{localStorage.removeItem('us-k')}catch(_){}
   m.textContent='This link is incomplete. Ask Aruu for the full link \u{1F499}';
-  addEventListener('hashchange',()=>{if(location.hash.includes('k='))location.reload()});
+  addEventListener('hashchange',()=>{if(location.hash.length>1)location.reload()});
 }
 })();
 </script></body></html>
